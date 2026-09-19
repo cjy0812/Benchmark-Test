@@ -1,0 +1,20 @@
+{
+  "system": {
+    "os": "Microsoft Windows 11 专业工作站版",
+    "cpu": "Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz",
+    "ram_gb": 7.8,
+    "version": "10.0.26200",
+    "architecture": "x64-based PC"
+  },
+  "bun": {
+    "version": "1.4.2"
+  },
+  "date": "2026-09-19",
+  "timestamp": "2026-09-19T22:37:36.8569560+08:00",
+  "hyperfine": {
+    "version": "hyperfine 1.20.0"
+  },
+  "node": {
+    "version": "v24.20.0"
+  }
+}

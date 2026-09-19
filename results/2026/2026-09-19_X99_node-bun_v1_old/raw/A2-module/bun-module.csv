@@ -1,0 +1,2 @@
+command,mean,stddev,median,user,system,min,max
+"""G:\Dev\bun\bin\bun.exe"" G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\startup-module.js",0.092051144,0.003862722395573255,0.09085224400000001,0.028499999999999998,0.06296875,0.088749844,0.10396064400000002

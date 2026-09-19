@@ -1,0 +1,61 @@
+# ============================================================
+# 设备信息模板
+# 用法：复制此文件，命名为 <device-alias>.yaml，填写实机数据
+# ============================================================
+
+device:
+  # 设备别名（用于 results/ 目录命名）
+  alias: "example-device"
+
+  # 测试日期（该设备首次用于测试的日期）
+  first_used: "YYYY-MM-DD"
+
+  # ==================== 硬件信息 ====================
+  hardware:
+    cpu:
+      model: "" # 型号全称，如 "Intel Core i9-13900K"
+      cores: 0 # 物理核心数
+      threads: 0 # 逻辑线程数
+      base_clock: "" # 基础频率，如 "3.0 GHz"
+      boost_clock: "" # 最高频率，如 "5.8 GHz"
+      tdp: "" # 热设计功耗，如 "125W"
+
+    ram:
+      total: "" # 总容量，如 "64GB"
+      type: "" # 类型，如 "DDR5"
+      speed: "" # 频率，如 "6000MHz"
+      channels: "" # 通道数，如 "Dual Channel"
+
+    gpu:
+      model: "" # 型号，如 "NVIDIA GeForce RTX 4090"
+      vram: "" # 显存，如 "24GB GDDR6X"
+      driver: "" # 驱动版本，如 "551.86"
+
+    storage:
+      - role: "system" # 角色：system / data / test
+        model: "" # 型号
+        type: "" # 类型：NVMe / SATA SSD / HDD
+        capacity: "" # 容量
+        interface: "" # 接口
+
+    motherboard:
+      model: "" # 主板型号（可选）
+      chipset: "" # 芯片组（可选）
+      bios: "" # BIOS 版本（可选）
+
+  # ==================== 软件环境 ====================
+  software:
+    os:
+      family: "" # 系列：Windows / Linux / macOS
+      distribution: "" # 发行版：如 "Windows 11 Pro"
+      version: "" # 版本号
+      kernel: "" # 内核版本
+      build: "" # 构建号（可选）
+
+    # 预装运行时（随系统安装的默认版本）
+    default_runtimes:
+      - name: ""
+        version: ""
+
+  # ==================== 备注 ====================
+  notes: ""

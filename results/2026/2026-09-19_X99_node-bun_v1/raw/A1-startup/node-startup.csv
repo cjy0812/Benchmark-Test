@@ -1,0 +1,2 @@
+command,mean,stddev,median,user,system,min,max
+node G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\hello.js,0.3026588149999999,0.01973842878569286,0.30037796,0.07828125,0.12890624999999994,0.28413391,0.37667371

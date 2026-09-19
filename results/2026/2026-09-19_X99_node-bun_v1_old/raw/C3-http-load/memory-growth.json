@@ -1,0 +1,10 @@
+{
+  "node": {
+    "before_mb": 0.0,
+    "after_mb": 0.0
+  },
+  "bun": {
+    "before_mb": 18.25,
+    "after_mb": 1.7
+  }
+}

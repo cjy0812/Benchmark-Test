@@ -1,0 +1,3271 @@
+{
+  "meta": {
+    "runtime": "node",
+    "version": "v24.20.0",
+    "pid": 29984,
+    "platform": "win32",
+    "arch": "x64",
+    "nodeVersion": "24.20.0",
+    "v8Version": "13.6.233.17-node.53",
+    "timestamp": "2026-09-19T14:56:27.641Z",
+    "hasGC": true,
+    "phase_timing": {
+      "baseline": "0.6s",
+      "module": "2.1s",
+      "workload": "1.8s",
+      "pressure": "7.3s"
+    }
+  },
+  "results": {
+    "baseline": [
+      {
+        "label": "P1.1-baseline",
+        "timestamp": 1789829787656,
+        "rss_mb": "33.85",
+        "heapTotal_mb": "6.02",
+        "heapUsed_mb": "4.09",
+        "external_mb": "1.58",
+        "arrayBuffers_mb": "0.13",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "1.00",
+            "used_mb": "0.39",
+            "available_mb": "0.61",
+            "utilization_pct": "39.4"
+          },
+          "old_space": {
+            "size_mb": "3.15",
+            "used_mb": "2.92",
+            "available_mb": "0.23",
+            "utilization_pct": "92.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.02",
+            "available_mb": "0.23",
+            "utilization_pct": "9.8"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.93",
+            "available_mb": "0.43",
+            "utilization_pct": "68.3"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "1.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "6.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "6.02",
+          "total_available_size_mb": "2236.46",
+          "used_heap_size_mb": "4.53",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.10",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P1.2-after-core-modules",
+        "timestamp": 1789829788171,
+        "rss_mb": "36.10",
+        "heapTotal_mb": "6.27",
+        "heapUsed_mb": "5.24",
+        "external_mb": "1.98",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "1.00",
+            "used_mb": "0.79",
+            "available_mb": "0.21",
+            "utilization_pct": "78.6"
+          },
+          "old_space": {
+            "size_mb": "3.40",
+            "used_mb": "3.19",
+            "available_mb": "0.21",
+            "utilization_pct": "93.9"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "100.0"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.13",
+            "available_mb": "0.24",
+            "utilization_pct": "82.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "1.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "6.52",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "6.52",
+          "total_available_size_mb": "2235.13",
+          "used_heap_size_mb": "5.86",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.10",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P1.3-after-heavy-objects",
+        "timestamp": 1789829788193,
+        "rss_mb": "62.27",
+        "heapTotal_mb": "44.18",
+        "heapUsed_mb": "18.08",
+        "external_mb": "1.98",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "6.92",
+            "available_mb": "9.07",
+            "utilization_pct": "21.6"
+          },
+          "old_space": {
+            "size_mb": "9.65",
+            "used_mb": "9.22",
+            "available_mb": "0.43",
+            "utilization_pct": "95.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.05",
+            "available_mb": "0.20",
+            "utilization_pct": "21.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.99",
+            "available_mb": "0.38",
+            "utilization_pct": "72.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.91",
+            "used_mb": "0.90",
+            "available_mb": "0.00",
+            "utilization_pct": "98.9"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "44.18",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "44.18",
+          "total_available_size_mb": "2221.90",
+          "used_heap_size_mb": "18.09",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P1.4-arraybuffer-1mb",
+        "timestamp": 1789829788193,
+        "rss_mb": "63.29",
+        "heapTotal_mb": "44.18",
+        "heapUsed_mb": "18.09",
+        "external_mb": "2.98",
+        "arrayBuffers_mb": "1.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "6.93",
+            "available_mb": "9.06",
+            "utilization_pct": "21.7"
+          },
+          "old_space": {
+            "size_mb": "9.65",
+            "used_mb": "9.22",
+            "available_mb": "0.43",
+            "utilization_pct": "95.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.05",
+            "available_mb": "0.20",
+            "utilization_pct": "21.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.99",
+            "available_mb": "0.38",
+            "utilization_pct": "72.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.91",
+            "used_mb": "0.90",
+            "available_mb": "0.00",
+            "utilization_pct": "98.9"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "44.18",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "44.18",
+          "total_available_size_mb": "2221.89",
+          "used_heap_size_mb": "18.10",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P1.4-arraybuffer-10mb",
+        "timestamp": 1789829788195,
+        "rss_mb": "73.35",
+        "heapTotal_mb": "44.18",
+        "heapUsed_mb": "18.10",
+        "external_mb": "12.98",
+        "arrayBuffers_mb": "11.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "6.95",
+            "available_mb": "9.05",
+            "utilization_pct": "21.7"
+          },
+          "old_space": {
+            "size_mb": "9.65",
+            "used_mb": "9.22",
+            "available_mb": "0.43",
+            "utilization_pct": "95.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.05",
+            "available_mb": "0.20",
+            "utilization_pct": "21.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.99",
+            "available_mb": "0.38",
+            "utilization_pct": "72.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.91",
+            "used_mb": "0.90",
+            "available_mb": "0.00",
+            "utilization_pct": "98.9"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "44.18",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "44.18",
+          "total_available_size_mb": "2221.88",
+          "used_heap_size_mb": "18.11",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P1.4-arraybuffer-100mb",
+        "timestamp": 1789829788218,
+        "rss_mb": "173.59",
+        "heapTotal_mb": "44.18",
+        "heapUsed_mb": "18.11",
+        "external_mb": "112.98",
+        "arrayBuffers_mb": "111.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "6.96",
+            "available_mb": "9.04",
+            "utilization_pct": "21.7"
+          },
+          "old_space": {
+            "size_mb": "9.65",
+            "used_mb": "9.22",
+            "available_mb": "0.43",
+            "utilization_pct": "95.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.05",
+            "available_mb": "0.20",
+            "utilization_pct": "21.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.99",
+            "available_mb": "0.38",
+            "utilization_pct": "72.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.91",
+            "used_mb": "0.90",
+            "available_mb": "0.00",
+            "utilization_pct": "98.9"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "44.18",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "44.18",
+          "total_available_size_mb": "2221.87",
+          "used_heap_size_mb": "18.12",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.16",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      }
+    ],
+    "module": [
+      {
+        "label": "P2.1-after-zlib",
+        "timestamp": 1789829788223,
+        "rss_mb": "159.61",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.19",
+        "external_mb": "113.02",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.11",
+            "available_mb": "15.89",
+            "utilization_pct": "0.4"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.79",
+            "available_mb": "0.48",
+            "utilization_pct": "73.5"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.05",
+            "available_mb": "0.00",
+            "utilization_pct": "19.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "0.99",
+            "available_mb": "0.38",
+            "utilization_pct": "72.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.71",
+          "used_heap_size_mb": "5.20",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.1-after-assert",
+        "timestamp": 1789829788431,
+        "rss_mb": "62.91",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.50",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.24",
+            "available_mb": "15.76",
+            "utilization_pct": "0.8"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.92",
+            "available_mb": "0.34",
+            "utilization_pct": "76.2"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.06",
+            "available_mb": "0.19",
+            "utilization_pct": "22.7"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.03",
+            "available_mb": "0.34",
+            "utilization_pct": "75.2"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.60",
+          "used_heap_size_mb": "5.51",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.1-after-events",
+        "timestamp": 1789829788644,
+        "rss_mb": "62.91",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.51",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.25",
+            "available_mb": "15.75",
+            "utilization_pct": "0.8"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.92",
+            "available_mb": "0.34",
+            "utilization_pct": "76.2"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.06",
+            "available_mb": "0.19",
+            "utilization_pct": "22.7"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.03",
+            "available_mb": "0.34",
+            "utilization_pct": "75.2"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.59",
+          "used_heap_size_mb": "5.52",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.1-after-buffer",
+        "timestamp": 1789829788847,
+        "rss_mb": "62.98",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.53",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.26",
+            "available_mb": "15.73",
+            "utilization_pct": "0.8"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.93",
+            "available_mb": "0.34",
+            "utilization_pct": "76.2"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.06",
+            "available_mb": "0.19",
+            "utilization_pct": "25.1"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.03",
+            "available_mb": "0.34",
+            "utilization_pct": "75.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.57",
+          "used_heap_size_mb": "5.54",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.30",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.1-after-string_decoder",
+        "timestamp": 1789829789048,
+        "rss_mb": "63.04",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.55",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.28",
+            "available_mb": "15.72",
+            "utilization_pct": "0.9"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "4.06",
+            "available_mb": "0.21",
+            "utilization_pct": "78.8"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "100.0"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.12",
+            "available_mb": "0.25",
+            "utilization_pct": "81.9"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.15",
+          "used_heap_size_mb": "5.96",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.2-after-gc",
+        "timestamp": 1789829789769,
+        "rss_mb": "63.05",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.57",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.29",
+            "available_mb": "15.71",
+            "utilization_pct": "0.9"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.93",
+            "available_mb": "0.34",
+            "utilization_pct": "76.3"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.07",
+            "available_mb": "0.18",
+            "utilization_pct": "28.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.03",
+            "available_mb": "0.33",
+            "utilization_pct": "75.5"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.53",
+          "used_heap_size_mb": "5.58",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.3-100-instances",
+        "timestamp": 1789829789770,
+        "rss_mb": "63.05",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.70",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.41",
+            "available_mb": "15.59",
+            "utilization_pct": "1.3"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.93",
+            "available_mb": "0.34",
+            "utilization_pct": "76.3"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.08",
+            "available_mb": "0.17",
+            "utilization_pct": "32.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.04",
+            "available_mb": "0.33",
+            "utilization_pct": "75.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.40",
+          "used_heap_size_mb": "5.71",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P2.4-after-cleanup",
+        "timestamp": 1789829790276,
+        "rss_mb": "63.05",
+        "heapTotal_mb": "39.02",
+        "heapUsed_mb": "5.71",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "0.42",
+            "available_mb": "15.58",
+            "utilization_pct": "1.3"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.93",
+            "available_mb": "0.34",
+            "utilization_pct": "76.3"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.08",
+            "available_mb": "0.17",
+            "utilization_pct": "32.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.04",
+            "available_mb": "0.33",
+            "utilization_pct": "75.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "16.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.02",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.02",
+          "total_available_size_mb": "2233.39",
+          "used_heap_size_mb": "5.72",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.30",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      }
+    ],
+    "workload": [
+      {
+        "label": "P3.1-json-1000",
+        "timestamp": 1789829790285,
+        "rss_mb": "63.68",
+        "heapTotal_mb": "39.23",
+        "heapUsed_mb": "7.26",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "1.72",
+            "available_mb": "14.28",
+            "utilization_pct": "5.4"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "3.96",
+            "available_mb": "0.31",
+            "utilization_pct": "76.9"
+          },
+          "code_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.16",
+            "utilization_pct": "100.0"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.04",
+            "available_mb": "0.33",
+            "utilization_pct": "76.1"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.21",
+            "used_mb": "0.21",
+            "available_mb": "15.79",
+            "utilization_pct": "98.8"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "39.23",
+          "total_heap_size_executable_mb": "0.25",
+          "total_physical_size_mb": "39.23",
+          "total_available_size_mb": "2231.63",
+          "used_heap_size_mb": "7.27",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.38",
+          "peak_malloced_memory_mb": "0.46",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P3.1-json-10000",
+        "timestamp": 1789829790361,
+        "rss_mb": "72.40",
+        "heapTotal_mb": "41.60",
+        "heapUsed_mb": "22.05",
+        "external_mb": "113.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "32.00",
+            "used_mb": "14.05",
+            "available_mb": "1.95",
+            "utilization_pct": "43.9"
+          },
+          "old_space": {
+            "size_mb": "5.15",
+            "used_mb": "4.23",
+            "available_mb": "0.92",
+            "utilization_pct": "82.1"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.38",
+            "utilization_pct": "24.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.07",
+            "available_mb": "0.30",
+            "utilization_pct": "78.2"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "2.33",
+            "used_mb": "2.32",
+            "available_mb": "13.68",
+            "utilization_pct": "99.8"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "41.60",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "41.60",
+          "total_available_size_mb": "2215.61",
+          "used_heap_size_mb": "22.05",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P3.1-json-100000",
+        "timestamp": 1789829790995,
+        "rss_mb": "185.24",
+        "heapTotal_mb": "200.78",
+        "heapUsed_mb": "120.81",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "48.86",
+            "available_mb": "15.13",
+            "utilization_pct": "38.2"
+          },
+          "old_space": {
+            "size_mb": "45.65",
+            "used_mb": "45.54",
+            "available_mb": "0.10",
+            "utilization_pct": "99.8"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.11",
+            "available_mb": "0.39",
+            "utilization_pct": "22.9"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.06",
+            "available_mb": "0.31",
+            "utilization_pct": "77.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "24.13",
+            "used_mb": "24.11",
+            "available_mb": "39.89",
+            "utilization_pct": "99.9"
+          },
+          "large_object_space": {
+            "size_mb": "1.13",
+            "used_mb": "1.12",
+            "available_mb": "0.00",
+            "utilization_pct": "99.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "200.78",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "200.78",
+          "total_available_size_mb": "2095.02",
+          "used_heap_size_mb": "120.82",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P3.2-array-500k",
+        "timestamp": 1789829791543,
+        "rss_mb": "210.80",
+        "heapTotal_mb": "207.74",
+        "heapUsed_mb": "104.75",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "25.94",
+            "available_mb": "38.06",
+            "utilization_pct": "20.3"
+          },
+          "old_space": {
+            "size_mb": "67.40",
+            "used_mb": "67.15",
+            "available_mb": "0.24",
+            "utilization_pct": "99.6"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.13",
+            "available_mb": "0.37",
+            "utilization_pct": "26.8"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.07",
+            "available_mb": "0.30",
+            "utilization_pct": "78.3"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "7.38",
+            "used_mb": "7.37",
+            "available_mb": "56.63",
+            "utilization_pct": "99.9"
+          },
+          "large_object_space": {
+            "size_mb": "3.10",
+            "used_mb": "3.09",
+            "available_mb": "0.00",
+            "utilization_pct": "99.7"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "207.74",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "207.74",
+          "total_available_size_mb": "2127.84",
+          "used_heap_size_mb": "104.76",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P3.3-grouped-result",
+        "timestamp": 1789829791597,
+        "rss_mb": "266.85",
+        "heapTotal_mb": "225.04",
+        "heapUsed_mb": "114.45",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "18.61",
+            "available_mb": "45.39",
+            "utilization_pct": "14.5"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.53",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.15",
+            "available_mb": "0.35",
+            "utilization_pct": "29.2"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.08",
+            "available_mb": "0.29",
+            "utilization_pct": "79.0"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "225.04",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "225.04",
+          "total_available_size_mb": "2125.51",
+          "used_heap_size_mb": "114.46",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P3.4-after-pipeline-gc",
+        "timestamp": 1789829792102,
+        "rss_mb": "266.85",
+        "heapTotal_mb": "225.04",
+        "heapUsed_mb": "114.46",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "18.62",
+            "available_mb": "45.38",
+            "utilization_pct": "14.5"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.53",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.15",
+            "available_mb": "0.35",
+            "utilization_pct": "29.2"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.08",
+            "available_mb": "0.29",
+            "utilization_pct": "79.0"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "225.04",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "225.04",
+          "total_available_size_mb": "2125.50",
+          "used_heap_size_mb": "114.47",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      }
+    ],
+    "pressure": [
+      {
+        "label": "P4.1-render-cycle-1",
+        "timestamp": 1789829792110,
+        "rss_mb": "267.39",
+        "heapTotal_mb": "225.38",
+        "heapUsed_mb": "124.27",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "28.08",
+            "available_mb": "35.92",
+            "utilization_pct": "21.9"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.52",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.16",
+            "available_mb": "0.34",
+            "utilization_pct": "32.1"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.09",
+            "available_mb": "0.28",
+            "utilization_pct": "79.6"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.33",
+            "used_mb": "0.32",
+            "available_mb": "63.68",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "225.38",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "225.38",
+          "total_available_size_mb": "2115.36",
+          "used_heap_size_mb": "124.28",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.57",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.1-render-cycle-2",
+        "timestamp": 1789829792322,
+        "rss_mb": "267.35",
+        "heapTotal_mb": "225.71",
+        "heapUsed_mb": "132.71",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "36.18",
+            "available_mb": "27.82",
+            "utilization_pct": "28.3"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.52",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.17",
+            "available_mb": "0.33",
+            "utilization_pct": "33.0"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.09",
+            "available_mb": "0.27",
+            "utilization_pct": "79.9"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.66",
+            "used_mb": "0.65",
+            "available_mb": "63.35",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "225.71",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "225.71",
+          "total_available_size_mb": "2106.59",
+          "used_heap_size_mb": "132.72",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.1-render-cycle-3",
+        "timestamp": 1789829792541,
+        "rss_mb": "268.04",
+        "heapTotal_mb": "226.04",
+        "heapUsed_mb": "142.31",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "45.45",
+            "available_mb": "18.55",
+            "utilization_pct": "35.5"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.52",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.17",
+            "available_mb": "0.33",
+            "utilization_pct": "34.9"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.10",
+            "available_mb": "0.27",
+            "utilization_pct": "80.3"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "1.00",
+            "used_mb": "0.97",
+            "available_mb": "63.03",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "226.04",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "226.04",
+          "total_available_size_mb": "2096.65",
+          "used_heap_size_mb": "142.32",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.51",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.1-render-cycle-4",
+        "timestamp": 1789829792754,
+        "rss_mb": "268.52",
+        "heapTotal_mb": "226.37",
+        "heapUsed_mb": "150.74",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "53.51",
+            "available_mb": "10.49",
+            "utilization_pct": "41.8"
+          },
+          "old_space": {
+            "size_mb": "87.65",
+            "used_mb": "87.11",
+            "available_mb": "0.52",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.20",
+            "available_mb": "0.30",
+            "utilization_pct": "39.3"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.11",
+            "available_mb": "0.25",
+            "utilization_pct": "81.4"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "1.33",
+            "used_mb": "1.30",
+            "available_mb": "62.70",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.52",
+            "used_mb": "7.51",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "226.37",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "226.37",
+          "total_available_size_mb": "2087.89",
+          "used_heap_size_mb": "150.75",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.34",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.1-render-cycle-5",
+        "timestamp": 1789829792971,
+        "rss_mb": "268.40",
+        "heapTotal_mb": "226.28",
+        "heapUsed_mb": "105.15",
+        "external_mb": "2.18",
+        "arrayBuffers_mb": "0.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "7.96",
+            "available_mb": "56.04",
+            "utilization_pct": "6.2"
+          },
+          "old_space": {
+            "size_mb": "88.40",
+            "used_mb": "87.90",
+            "available_mb": "0.49",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.20",
+            "available_mb": "0.30",
+            "utilization_pct": "39.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.11",
+            "available_mb": "0.25",
+            "utilization_pct": "81.5"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.33",
+            "used_mb": "0.32",
+            "available_mb": "63.68",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.68",
+            "used_mb": "7.66",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "226.28",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "226.28",
+          "total_available_size_mb": "2134.47",
+          "used_heap_size_mb": "105.16",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.2-buffer-5mb-x5",
+        "timestamp": 1789829793180,
+        "rss_mb": "289.12",
+        "heapTotal_mb": "226.28",
+        "heapUsed_mb": "105.17",
+        "external_mb": "27.18",
+        "arrayBuffers_mb": "25.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "7.97",
+            "available_mb": "56.03",
+            "utilization_pct": "6.2"
+          },
+          "old_space": {
+            "size_mb": "88.40",
+            "used_mb": "87.90",
+            "available_mb": "0.49",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.20",
+            "available_mb": "0.30",
+            "utilization_pct": "39.4"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.11",
+            "available_mb": "0.25",
+            "utilization_pct": "81.5"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.33",
+            "used_mb": "0.32",
+            "available_mb": "63.68",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.68",
+            "used_mb": "7.66",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "226.28",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "226.28",
+          "total_available_size_mb": "2134.46",
+          "used_heap_size_mb": "105.17",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "1.62",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.2-buffer-10mb-x5",
+        "timestamp": 1789829793402,
+        "rss_mb": "328.37",
+        "heapTotal_mb": "226.28",
+        "heapUsed_mb": "105.22",
+        "external_mb": "77.18",
+        "arrayBuffers_mb": "75.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "7.98",
+            "available_mb": "56.02",
+            "utilization_pct": "6.2"
+          },
+          "old_space": {
+            "size_mb": "88.40",
+            "used_mb": "87.90",
+            "available_mb": "0.48",
+            "utilization_pct": "99.4"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.22",
+            "available_mb": "0.28",
+            "utilization_pct": "43.8"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.13",
+            "available_mb": "0.24",
+            "utilization_pct": "82.5"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.33",
+            "used_mb": "0.32",
+            "available_mb": "63.68",
+            "utilization_pct": "97.9"
+          },
+          "large_object_space": {
+            "size_mb": "7.68",
+            "used_mb": "7.66",
+            "available_mb": "0.00",
+            "utilization_pct": "99.8"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "226.28",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "226.28",
+          "total_available_size_mb": "2134.41",
+          "used_heap_size_mb": "105.22",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.2-buffer-20mb-x5",
+        "timestamp": 1789829793628,
+        "rss_mb": "340.05",
+        "heapTotal_mb": "134.52",
+        "heapUsed_mb": "5.04",
+        "external_mb": "122.18",
+        "arrayBuffers_mb": "100.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "0.00",
+            "available_mb": "63.99",
+            "utilization_pct": "0.0"
+          },
+          "old_space": {
+            "size_mb": "4.40",
+            "used_mb": "3.62",
+            "available_mb": "0.54",
+            "utilization_pct": "82.3"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.00",
+            "utilization_pct": "23.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.05",
+            "available_mb": "0.00",
+            "utilization_pct": "76.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "134.52",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "134.52",
+          "total_available_size_mb": "2234.01",
+          "used_heap_size_mb": "5.05",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.3-closures-50",
+        "timestamp": 1789829794346,
+        "rss_mb": "340.05",
+        "heapTotal_mb": "134.52",
+        "heapUsed_mb": "9.19",
+        "external_mb": "122.18",
+        "arrayBuffers_mb": "100.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "4.16",
+            "available_mb": "59.84",
+            "utilization_pct": "3.2"
+          },
+          "old_space": {
+            "size_mb": "4.40",
+            "used_mb": "3.62",
+            "available_mb": "0.54",
+            "utilization_pct": "82.3"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.00",
+            "utilization_pct": "23.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.05",
+            "available_mb": "0.00",
+            "utilization_pct": "76.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "134.52",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "134.52",
+          "total_available_size_mb": "2229.86",
+          "used_heap_size_mb": "9.20",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.4-idle-1s",
+        "timestamp": 1789829795349,
+        "rss_mb": "340.05",
+        "heapTotal_mb": "134.52",
+        "heapUsed_mb": "9.28",
+        "external_mb": "122.18",
+        "arrayBuffers_mb": "100.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "4.24",
+            "available_mb": "59.75",
+            "utilization_pct": "3.3"
+          },
+          "old_space": {
+            "size_mb": "4.40",
+            "used_mb": "3.62",
+            "available_mb": "0.54",
+            "utilization_pct": "82.3"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.00",
+            "utilization_pct": "23.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.05",
+            "available_mb": "0.00",
+            "utilization_pct": "76.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "134.52",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "134.52",
+          "total_available_size_mb": "2229.77",
+          "used_heap_size_mb": "9.29",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.4-idle-3s",
+        "timestamp": 1789829797360,
+        "rss_mb": "340.05",
+        "heapTotal_mb": "134.52",
+        "heapUsed_mb": "9.29",
+        "external_mb": "122.18",
+        "arrayBuffers_mb": "100.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "4.25",
+            "available_mb": "59.74",
+            "utilization_pct": "3.3"
+          },
+          "old_space": {
+            "size_mb": "4.40",
+            "used_mb": "3.62",
+            "available_mb": "0.54",
+            "utilization_pct": "82.3"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.00",
+            "utilization_pct": "23.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.05",
+            "available_mb": "0.00",
+            "utilization_pct": "76.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "134.52",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "134.52",
+          "total_available_size_mb": "2229.76",
+          "used_heap_size_mb": "9.30",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      },
+      {
+        "label": "P4.4-idle-5s",
+        "timestamp": 1789829799377,
+        "rss_mb": "340.05",
+        "heapTotal_mb": "134.52",
+        "heapUsed_mb": "9.34",
+        "external_mb": "122.18",
+        "arrayBuffers_mb": "100.14",
+        "heapSpaces": {
+          "read_only_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_space": {
+            "size_mb": "128.00",
+            "used_mb": "4.30",
+            "available_mb": "59.69",
+            "utilization_pct": "3.4"
+          },
+          "old_space": {
+            "size_mb": "4.40",
+            "used_mb": "3.62",
+            "available_mb": "0.54",
+            "utilization_pct": "82.3"
+          },
+          "code_space": {
+            "size_mb": "0.50",
+            "used_mb": "0.12",
+            "available_mb": "0.00",
+            "utilization_pct": "23.5"
+          },
+          "shared_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_space": {
+            "size_mb": "1.37",
+            "used_mb": "1.05",
+            "available_mb": "0.00",
+            "utilization_pct": "76.7"
+          },
+          "shared_trusted_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "new_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "64.00",
+            "utilization_pct": "0.0"
+          },
+          "large_object_space": {
+            "size_mb": "0.25",
+            "used_mb": "0.25",
+            "available_mb": "0.00",
+            "utilization_pct": "98.5"
+          },
+          "code_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "shared_trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          },
+          "trusted_large_object_space": {
+            "size_mb": "0.00",
+            "used_mb": "0.00",
+            "available_mb": "0.00",
+            "utilization_pct": "0.0"
+          }
+        },
+        "v8": {
+          "total_heap_size_mb": "134.52",
+          "total_heap_size_executable_mb": "0.50",
+          "total_physical_size_mb": "134.52",
+          "total_available_size_mb": "2229.71",
+          "used_heap_size_mb": "9.35",
+          "heap_size_limit_mb": "2240.00",
+          "malloced_memory_mb": "0.27",
+          "peak_malloced_memory_mb": "4.57",
+          "does_zap_garbage": 0
+        }
+      }
+    ]
+  },
+  "derived": {
+    "baseline": {
+      "snapshot_count": 6,
+      "mean_rss_mb": "73.74",
+      "stddev_rss_mb": "46.94",
+      "cv_pct": "63.65",
+      "min_rss_mb": "33.85",
+      "max_rss_mb": "173.59",
+      "peak_delta_mb": "139.74",
+      "growth_mb": "139.74"
+    },
+    "module": {
+      "snapshot_count": 8,
+      "mean_rss_mb": "75.08",
+      "stddev_rss_mb": "31.95",
+      "cv_pct": "42.56",
+      "min_rss_mb": "62.91",
+      "max_rss_mb": "159.61",
+      "peak_delta_mb": "96.70",
+      "growth_mb": "-96.56"
+    },
+    "workload": {
+      "snapshot_count": 6,
+      "mean_rss_mb": "177.64",
+      "stddev_rss_mb": "82.80",
+      "cv_pct": "46.61",
+      "min_rss_mb": "63.68",
+      "max_rss_mb": "266.85",
+      "peak_delta_mb": "203.17",
+      "growth_mb": "203.17"
+    },
+    "pressure": {
+      "snapshot_count": 12,
+      "mean_rss_mb": "304.79",
+      "stddev_rss_mb": "33.92",
+      "cv_pct": "11.13",
+      "min_rss_mb": "267.35",
+      "max_rss_mb": "340.05",
+      "peak_delta_mb": "72.70",
+      "growth_mb": "72.66"
+    }
+  }
+}

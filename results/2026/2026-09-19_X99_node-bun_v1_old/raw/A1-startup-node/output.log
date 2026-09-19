@@ -1,0 +1,1 @@
+Benchmark 1: node G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\hello.js   Time (mean ± σ):     289.6 ms ±  24.0 ms    [User: 84.7 ms, System: 105.6 ms]   Range (min … max):   238.7 ms … 350.8 ms    20 runs  

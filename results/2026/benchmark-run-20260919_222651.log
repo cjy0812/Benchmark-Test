@@ -1,0 +1,87 @@
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:179:39
+Line |
+ 179 |  … son -Depth 10 | Out-File "$OutputDir\environment.json" -Encoding UTF8
+     |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\environment.json'.
+
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\A1-startup-node\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\A1-startup-bun\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\A2-module-node\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\A2-module-bun\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\B-js-node\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\B-js-bun\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\C1-memory-node\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\C1-memory-bun\output.log
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:285:33
+Line |
+ 285 |  … rtTo-Json | Out-File "$OutputDir\raw\C2-http-idle\node-idle.json" -En …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\C2-http-idle\node-idle.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:327:15
+Line |
+ 327 |  …   $output | Out-File "$OutputDir\raw\D-http\node-autocannon.json" -En …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\D-http\node-autocannon.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:340:15
+Line |
+ 340 |  …   $output | Out-File "$OutputDir\raw\D-http\bun-autocannon.json" -Enc …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\D-http\bun-autocannon.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:350:33
+Line |
+ 350 |  … rtTo-Json | Out-File "$OutputDir\raw\C3-http-load\memory-growth.json" …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\C3-http-load\memory-growth.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:374:35
+Line |
+ 374 |  … rtTo-Json | Out-File "$OutputDir\raw\E-packages\npm-cold.json" -Encod …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\E-packages\npm-cold.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:385:35
+Line |
+ 385 |  … rtTo-Json | Out-File "$OutputDir\raw\E-packages\bun-cold.json" -Encod …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\E-packages\bun-cold.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:391:35
+Line |
+ 391 |  … rtTo-Json | Out-File "$OutputDir\raw\E-packages\npm-warm.json" -Encod …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\E-packages\npm-warm.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:396:35
+Line |
+ 396 |  … rtTo-Json | Out-File "$OutputDir\raw\E-packages\bun-warm.json" -Encod …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\E-packages\bun-warm.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:416:41
+Line |
+ 416 |  … rtTo-Json | Out-File "$OutputDir\raw\F-build\node-build.json" -Encodi …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\F-build\node-build.json'.
+
+Out-File: G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\run-benchmark.ps1:421:40
+Line |
+ 421 |  … rtTo-Json | Out-File "$OutputDir\raw\F-build\bun-build.json" -Encodin …
+     |                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+     | Could not find a part of the path
+     | 'G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\F-build\bun-build.json'.
+
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\G-compat-node\output.log
+G:\GitHub\Benchmark-Test\results\2026\2026-09-19_X99_node-bun_v1\raw\G-compat-bun\output.log

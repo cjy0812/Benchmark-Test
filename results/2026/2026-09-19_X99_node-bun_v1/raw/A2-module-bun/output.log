@@ -1,0 +1,1 @@
+Benchmark 1: "G:\Dev\bun\bin\bun.exe" G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\startup-module.js   Time (mean ± σ):      93.5 ms ±   6.1 ms    [User: 31.7 ms, System: 58.3 ms]   Range (min … max):    88.5 ms … 112.5 ms    20 runs  

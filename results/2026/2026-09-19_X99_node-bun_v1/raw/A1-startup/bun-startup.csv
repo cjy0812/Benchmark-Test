@@ -1,0 +1,2 @@
+command,mean,stddev,median,user,system,min,max
+"""G:\Dev\bun\bin\bun.exe"" G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\hello.js",0.07932939900000001,0.005321661118928049,0.077476404,0.016624999999999997,0.05687500000000003,0.07393240400000001,0.091484304

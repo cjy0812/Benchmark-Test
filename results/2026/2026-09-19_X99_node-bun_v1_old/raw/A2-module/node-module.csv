@@ -1,0 +1,2 @@
+command,mean,stddev,median,user,system,min,max
+node G:\GitHub\Benchmark-Test\suites\runtime\node-vs-bun\scripts\startup-module.js,0.30361812,0.016320842112674278,0.30065872000000005,0.08796875000000003,0.12546875,0.29103297,0.36915157000000004
