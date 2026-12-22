@@ -1,0 +1,44 @@
+[
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 0,
+    "name": "A",
+    "score": 14.9,
+    "summary": "3.1\nScore\n14.9\n± 0.67\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 0,
+    "name": "B-gpu-raster",
+    "score": 15.3,
+    "summary": "3.1\nScore\n15.3\n± 0.87\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 1,
+    "name": "B-gpu-raster",
+    "score": 15.5,
+    "summary": "3.1\nScore\n15.5\n± 1.1\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 1,
+    "name": "A",
+    "score": 15.3,
+    "summary": "3.1\nScore\n15.3\n± 0.99\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 2,
+    "name": "A",
+    "score": 15,
+    "summary": "3.1\nScore\n15.0\n± 0.86\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "round": 2,
+    "name": "B-gpu-raster",
+    "score": 15.2,
+    "summary": "3.1\nScore\n15.2\n± 0.97\nDetails"
+  }
+]

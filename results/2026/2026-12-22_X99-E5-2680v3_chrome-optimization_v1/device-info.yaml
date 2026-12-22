@@ -1,0 +1,65 @@
+# ============================================================
+# 设备信息：X99 平台 (E5-2680 v3)
+# ============================================================
+
+device:
+  alias: "X99-E5-2680v3"
+  first_used: "2026-09-19"
+
+  # ==================== 硬件信息 ====================
+  hardware:
+    cpu:
+      model: "Intel Xeon E5-2680 v3"
+      cores: 12
+      threads: 24
+      base_clock: "2.5 GHz"
+      boost_clock: "3.3 GHz"
+      tdp: "120W"
+
+    ram:
+      total: "~8 GB (7.84 GB usable)"
+      type: "DDR4"
+      speed: "待补充"
+      channels: "Quad Channel"
+
+    gpu:
+      model: "待补充"
+      vram: "待补充"
+      driver: "待补充"
+
+    storage:
+      - role: "system"
+        model: "待补充"
+        type: "SSD (系统盘)"
+        capacity: "~128 GB"
+        interface: "待补充"
+
+    motherboard:
+      model: "INTEL X99"
+      chipset: "Intel X99"
+      bios: "待补充"
+
+  # ==================== 软件环境 ====================
+  software:
+    os:
+      family: "Windows"
+      distribution: "Windows 11 Pro for Workstations"
+      version: "10.0.26200"
+      kernel: "10.0.26200"
+      build: "26200"
+
+    default_runtimes:
+      - name: "Node.js"
+        version: "v24.20.0"
+      - name: "npm"
+        version: "11.19.0"
+      - name: "Bun"
+        version: "1.4.2"
+        install_path: "G:\\Dev\\bun"
+
+  # ==================== 备注 ====================
+  notes: >
+    X99 平台工作站。
+    系统盘剩余空间约 9.3 GB，需注意大文件测试的磁盘空间。
+    8GB RAM 环境，测试期间需关闭浏览器/IDE 等大型应用。
+    建议在测试 Category E/F 前确认磁盘空间足够。

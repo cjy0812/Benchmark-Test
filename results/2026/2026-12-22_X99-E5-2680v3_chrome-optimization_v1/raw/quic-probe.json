@@ -1,0 +1,88 @@
+[
+  {
+    "arm": "A-enable",
+    "url": "https://www.google.com/generate_204",
+    "error": "Error: net::ERR_ABORTED at https://www.google.com/generate_204"
+  },
+  {
+    "arm": "A-enable",
+    "url": "https://www.cloudflare.com/cdn-cgi/trace",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 498.1000000014901,
+      "dom": 508,
+      "transfer": 569
+    }
+  },
+  {
+    "arm": "A-enable",
+    "url": "https://www.youtube.com/generate_204",
+    "error": "Error: net::ERR_ABORTED at https://www.youtube.com/generate_204"
+  },
+  {
+    "arm": "A-enable",
+    "url": "https://www.facebook.com/robots.txt",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 499.79999999701977,
+      "dom": 577.3999999985099,
+      "transfer": 4380
+    }
+  },
+  {
+    "arm": "A-enable",
+    "url": "https://www.wikipedia.org/",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 739.3000000044703,
+      "dom": 2249.2000000029802,
+      "transfer": 29500
+    }
+  },
+  {
+    "arm": "B-disable",
+    "url": "https://www.google.com/generate_204",
+    "error": "Error: net::ERR_ABORTED at https://www.google.com/generate_204"
+  },
+  {
+    "arm": "B-disable",
+    "url": "https://www.cloudflare.com/cdn-cgi/trace",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 501.79999999701977,
+      "dom": 511.3999999985099,
+      "transfer": 570
+    }
+  },
+  {
+    "arm": "B-disable",
+    "url": "https://www.youtube.com/generate_204",
+    "error": "Error: net::ERR_ABORTED at https://www.youtube.com/generate_204"
+  },
+  {
+    "arm": "B-disable",
+    "url": "https://www.facebook.com/robots.txt",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 521.6000000014901,
+      "dom": 606.8999999985099,
+      "transfer": 4380
+    }
+  },
+  {
+    "arm": "B-disable",
+    "url": "https://www.wikipedia.org/",
+    "status": 200,
+    "data": {
+      "protocol": "h2",
+      "ttfb": 760.8999999985099,
+      "dom": 1816,
+      "transfer": 29500
+    }
+  }
+]

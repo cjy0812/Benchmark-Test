@@ -1,0 +1,140 @@
+[
+  {
+    "name": "baseline",
+    "args": [],
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "unavailable_off",
+      "skia_graphite": "unavailable_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "unavailable_off",
+      "video_encode": "enabled",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webnn": "disabled_off"
+    },
+    "renderer": "ANGLE (AMD, AMD Radeon HD 6700 Series (0x000068BA) Direct3D11 vs_5_0 ps_5_0, D3D11-8.17.10.1433)",
+    "displayCompositor": "disabled_off_ok",
+    "screen": {
+      "screen": [
+        1680,
+        1050
+      ],
+      "inner": [
+        1680,
+        1050
+      ],
+      "dpr": 1,
+      "body": ""
+    }
+  },
+  {
+    "name": "dxgi1",
+    "args": [
+      "--enable-features=DXGIWaitableSwapChain:DXGIWaitableSwapChainMaxQueuedFrames/1"
+    ],
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "unavailable_off",
+      "skia_graphite": "unavailable_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "unavailable_off",
+      "video_encode": "enabled",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webnn": "disabled_off"
+    },
+    "renderer": "ANGLE (AMD, AMD Radeon HD 6700 Series (0x000068BA) Direct3D11 vs_5_0 ps_5_0, D3D11-8.17.10.1433)",
+    "displayCompositor": "disabled_off_ok",
+    "screen": {
+      "screen": [
+        1680,
+        1050
+      ],
+      "inner": [
+        1680,
+        1050
+      ],
+      "dpr": 1,
+      "body": ""
+    }
+  },
+  {
+    "name": "dxgi2",
+    "args": [
+      "--enable-features=DXGIWaitableSwapChain:DXGIWaitableSwapChainMaxQueuedFrames/2"
+    ],
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "unavailable_off",
+      "skia_graphite": "unavailable_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "unavailable_off",
+      "video_encode": "enabled",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webnn": "disabled_off"
+    },
+    "renderer": "ANGLE (AMD, AMD Radeon HD 6700 Series (0x000068BA) Direct3D11 vs_5_0 ps_5_0, D3D11-8.17.10.1433)",
+    "displayCompositor": "disabled_off_ok",
+    "screen": {
+      "screen": [
+        1680,
+        1050
+      ],
+      "inner": [
+        1680,
+        1050
+      ],
+      "dpr": 1,
+      "body": ""
+    }
+  },
+  {
+    "name": "dxgi3",
+    "args": [
+      "--enable-features=DXGIWaitableSwapChain:DXGIWaitableSwapChainMaxQueuedFrames/3"
+    ],
+    "featureStatus": {
+      "2d_canvas": "enabled",
+      "direct_rendering_display_compositor": "disabled_off_ok",
+      "gpu_compositing": "enabled",
+      "multiple_raster_threads": "enabled_on",
+      "opengl": "enabled_on",
+      "rasterization": "unavailable_off",
+      "skia_graphite": "unavailable_off",
+      "trees_in_viz": "disabled_off",
+      "video_decode": "unavailable_off",
+      "video_encode": "enabled",
+      "webgl": "enabled",
+      "webgpu": "enabled",
+      "webnn": "disabled_off"
+    },
+    "renderer": "ANGLE (AMD, AMD Radeon HD 6700 Series (0x000068BA) Direct3D11 vs_5_0 ps_5_0, D3D11-8.17.10.1433)",
+    "displayCompositor": "disabled_off_ok",
+    "screen": {
+      "screen": [
+        1680,
+        1050
+      ],
+      "inner": [
+        1680,
+        1050
+      ],
+      "dpr": 1,
+      "body": ""
+    }
+  }
+]

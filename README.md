@@ -27,10 +27,11 @@
 
 ## 当前测试项目
 
-| 领域    | 测试项目          | 状态     | 计划                                                           |
-| ------- | ----------------- | -------- | -------------------------------------------------------------- |
-| Browser | Chrome vs Firefox | 📋 待执行 | [查看计划](suites/browser/chrome-vs-firefox/benchmark-plan.md) |
-| Runtime | Node.js vs Bun    | 📋 待执行 | [查看计划](suites/runtime/node-vs-bun/benchmark-plan.md)       |
+| 领域    | 测试项目             | 状态     | 计划                                                                                                                        |
+| ------- | -------------------- | -------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Browser | Chrome vs Firefox    | 📋 待执行 | [查看计划](suites/browser/chrome-vs-firefox/benchmark-plan.md)                                                              |
+| Browser | Chrome 实验性配置 A/B | ✅ 已归档 | [测试计划](suites/browser/chrome-experimental-flags/benchmark-plan.md) · [2026-12-22 结果](results/2026/2026-12-22_X99-E5-2680v3_chrome-optimization_v1/README.md) |
+| Runtime | Node.js vs Bun       | 📋 待执行 | [查看计划](suites/runtime/node-vs-bun/benchmark-plan.md)                                                                    |
 
 **图例：** ✅ 已完成 · 🔄 进行中 · 📋 待执行 · ❌ 已取消
 
@@ -45,9 +46,10 @@ Benchmark-Test/
 ├── .gitattributes             # Git 属性配置                        |
 │                                                               统一规范层
 ├── standards/                 # 基准测试标准定义 ───────────────────┘
-│   ├── BENCHMARK_STANDARD.md  #   └─ 总纲（原则、流程、统计规则）
-│   ├── runtime-standard.md    #   └─ 运行时对比标准
-│   └── browser-standard.md    #   └─ 浏览器对比标准
+│   ├── BENCHMARK_STANDARD.md   # 总纲（原则、流程、统计规则）
+│   ├── runtime-standard.md     # 运行时对比标准
+│   ├── browser-standard.md     # 浏览器间对比标准
+│   └── browser-tuning-standard.md # 浏览器配置 A/B 标准
 │
 ├── devices/                   # 设备信息档案
 │   ├── device-template.yaml   #   设备信息模板
@@ -60,9 +62,11 @@ Benchmark-Test/
 │   │       └── scripts/       #   测试脚本
 │   │
 │   └── browser/
-│       └── chrome-vs-firefox/ #   Chrome vs Firefox 测试套件
-│           ├── benchmark-plan.md
-│           └── scripts/       #   测试脚本
+│       ├── chrome-vs-firefox/          # Chrome vs Firefox 测试套件
+│       │   ├── benchmark-plan.md
+│       │   └── scripts/
+│       └── chrome-experimental-flags/  # Chrome 实验性配置 A/B
+│           └── benchmark-plan.md
 │
 ├── results/                   # 测试结果（按年份归档）
 │   └── 2026/                  #   2026 年测试结果

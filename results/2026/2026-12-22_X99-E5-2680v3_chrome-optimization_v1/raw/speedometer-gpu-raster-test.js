@@ -1,0 +1,10 @@
+const p=require("C:/Users/ling4/AppData/Local/Temp/bunx-234776937-@wonderwhy-er/desktop-commander@latest/node_modules/puppeteer"),fs=require("fs"),path=require("path"),root="X:/tmp/chrome-ab-20261222";
+const configs=[{name:"A",args:[]},{name:"B-gpu-raster",args:["--enable-gpu-rasterization","--ignore-gpu-blocklist"]}],order=[["A","B-gpu-raster"],["B-gpu-raster","A"],["A","B-gpu-raster"]],all=[];
+(async()=>{for(let round=0;round<3;round++){for(const name of order[round]){const cfg=configs.find(x=>x.name===name),profile=path.join(root,"speed-"+round+"-"+name);let b;
+try{b=await p.launch({executablePath:"C:/Users/ling4/scoop/apps/Googlechrome/current/chrome.exe",headless:"new",userDataDir:profile,args:["--no-first-run","--no-default-browser-check","--disable-extensions","--disable-background-networking",...cfg.args],defaultViewport:{width:1280,height:800}});
+const page=await b.newPage();await page.goto("https://browserbench.org/Speedometer3.1/",{waitUntil:"networkidle2",timeout:90000});await page.click("button.start-tests-button");
+await page.waitForFunction(()=>/Score\s+\d/.test(document.body.innerText),{timeout:180000});
+const body=await page.evaluate(()=>document.body.innerText),m=body.match(/Score\s+([0-9]+(?:\.[0-9]+)?)/);const data={benchmark:"Speedometer3.1",round,name,score:m?Number(m[1]):null,summary:body.slice(-3000)};all.push(data);fs.writeFileSync(path.join(root,"speedometer-results.json"),JSON.stringify(all,null,2));console.log(JSON.stringify({round,name,score:data.score}));
+}catch(e){all.push({benchmark:"Speedometer3.1",round,name,error:String(e)});fs.writeFileSync(path.join(root,"speedometer-results.json"),JSON.stringify(all,null,2));console.log("ERROR",round,name,String(e));}
+finally{if(b)await b.close().catch(()=>{});fs.rmSync(profile,{recursive:true,force:true});}
+}}})();

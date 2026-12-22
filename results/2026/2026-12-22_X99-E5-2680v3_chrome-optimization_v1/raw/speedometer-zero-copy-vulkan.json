@@ -1,0 +1,44 @@
+[
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 0,
+    "name": "C",
+    "score": 14.8,
+    "summary": "3.1\nScore\n14.8\n± 0.99\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 1,
+    "name": "A",
+    "score": 14.7,
+    "summary": "3.1\nScore\n14.7\n± 0.76\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 2,
+    "name": "C",
+    "score": 14.6,
+    "summary": "3.1\nScore\n14.6\n± 0.95\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 3,
+    "name": "D",
+    "score": 15.1,
+    "summary": "3.1\nScore\n15.1\n± 1.0\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 4,
+    "name": "A",
+    "score": 14.7,
+    "summary": "3.1\nScore\n14.7\n± 0.92\nDetails"
+  },
+  {
+    "benchmark": "Speedometer3.1",
+    "order": 5,
+    "name": "D",
+    "score": 14.9,
+    "summary": "3.1\nScore\n14.9\n± 0.87\nDetails"
+  }
+]

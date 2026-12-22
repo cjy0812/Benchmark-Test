@@ -218,5 +218,6 @@ results/<year>/
 
 - [Runtime Benchmark Standard](runtime-standard.md) — Node.js vs Bun 等运行时对比
 - [Browser Benchmark Standard](browser-standard.md) — Chrome vs Firefox 等浏览器对比
+- [Browser Configuration Tuning Standard](browser-tuning-standard.md) — 浏览器 flags、缓存后端、GPU/合成器与协议功能的隔离 A/B 测试
 
 > 新增测试领域时，需创建对应的子标准文件，并在本索引中添加引用。

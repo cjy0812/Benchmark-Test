@@ -1,0 +1,472 @@
+[
+  {
+    "trial": 1,
+    "arm": "A",
+    "flag": "desktop default",
+    "downloadMs": 16827,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "3cf86766-cce3-4e5a-a784-8e73f8a8651e",
+    "willBegin": {
+      "frameId": "C14E154CE78CD824E986DD4F163A0004",
+      "guid": "3cf86766-cce3-4e5a-a784-8e73f8a8651e",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 1,
+    "rangeRequestCount": 0,
+    "requests": [
+      {
+        "id": 1,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 33554432,
+        "durationMs": 16702,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:35:54.329Z"
+  },
+  {
+    "trial": 2,
+    "arm": "B",
+    "flag": "--enable-features=ParallelDownloading",
+    "downloadMs": 5842,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "9d139f1b-3906-40a7-90d7-b10b24609b2d",
+    "willBegin": {
+      "frameId": "2FF67FB276D4305468FC0113AA120DE7",
+      "guid": "9d139f1b-3906-40a7-90d7-b10b24609b2d",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 3,
+    "rangeRequestCount": 2,
+    "requests": [
+      {
+        "id": 2,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5554,
+        "state": "aborted"
+      },
+      {
+        "id": 3,
+        "range": "bytes=11184810-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5552,
+        "state": "aborted"
+      },
+      {
+        "id": 4,
+        "range": "bytes=22369620-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11184812,
+        "durationMs": 5551,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:36:03.990Z"
+  },
+  {
+    "trial": 3,
+    "arm": "B",
+    "flag": "--enable-features=ParallelDownloading",
+    "downloadMs": 5826,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "fd9282c7-4b76-45de-84a8-591114f169f1",
+    "willBegin": {
+      "frameId": "82B950777147017BCB6EB3754FECB302",
+      "guid": "fd9282c7-4b76-45de-84a8-591114f169f1",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 3,
+    "rangeRequestCount": 2,
+    "requests": [
+      {
+        "id": 5,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5552,
+        "state": "aborted"
+      },
+      {
+        "id": 6,
+        "range": "bytes=11184810-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5548,
+        "state": "aborted"
+      },
+      {
+        "id": 7,
+        "range": "bytes=22369620-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11184812,
+        "durationMs": 5548,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:36:12.630Z"
+  },
+  {
+    "trial": 4,
+    "arm": "A",
+    "flag": "desktop default",
+    "downloadMs": 16811,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "a23fc4a9-e6ac-4986-a483-db83d02427bf",
+    "willBegin": {
+      "frameId": "0198AF8702B68ECCBD7038E4B155D00B",
+      "guid": "a23fc4a9-e6ac-4986-a483-db83d02427bf",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 1,
+    "rangeRequestCount": 0,
+    "requests": [
+      {
+        "id": 8,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 33554432,
+        "durationMs": 16667,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:36:32.215Z"
+  },
+  {
+    "trial": 5,
+    "arm": "B",
+    "flag": "--enable-features=ParallelDownloading",
+    "downloadMs": 5826,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "718edc1e-f864-4bba-a30d-94b807456dfe",
+    "willBegin": {
+      "frameId": "B90A64B1891D6F83F8E7897F95D061A0",
+      "guid": "718edc1e-f864-4bba-a30d-94b807456dfe",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 3,
+    "rangeRequestCount": 2,
+    "requests": [
+      {
+        "id": 9,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5550,
+        "state": "aborted"
+      },
+      {
+        "id": 10,
+        "range": "bytes=11184810-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5547,
+        "state": "aborted"
+      },
+      {
+        "id": 11,
+        "range": "bytes=22369620-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11184812,
+        "durationMs": 5549,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:36:40.811Z"
+  },
+  {
+    "trial": 6,
+    "arm": "A",
+    "flag": "desktop default",
+    "downloadMs": 16807,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "910f3748-f3e9-468b-a394-4896d6e7fa4c",
+    "willBegin": {
+      "frameId": "E0914E9B17AADE2EC462CDE28F42250F",
+      "guid": "910f3748-f3e9-468b-a394-4896d6e7fa4c",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 1,
+    "rangeRequestCount": 0,
+    "requests": [
+      {
+        "id": 12,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 33554432,
+        "durationMs": 16654,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:37:00.423Z"
+  },
+  {
+    "trial": 7,
+    "arm": "A",
+    "flag": "desktop default",
+    "downloadMs": 16814,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "ec2ad0ac-daea-46ce-8ba0-0c6fa7887bca",
+    "willBegin": {
+      "frameId": "03EF05E9B8D9144315FE3F4CE0A8D09D",
+      "guid": "ec2ad0ac-daea-46ce-8ba0-0c6fa7887bca",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 1,
+    "rangeRequestCount": 0,
+    "requests": [
+      {
+        "id": 13,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 33554432,
+        "durationMs": 16667,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:37:19.995Z"
+  },
+  {
+    "trial": 8,
+    "arm": "B",
+    "flag": "--enable-features=ParallelDownloading",
+    "downloadMs": 5866,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "2190a0e4-be3f-4dfe-aac0-830610c0a06f",
+    "willBegin": {
+      "frameId": "B4FEC8F540CD6F9788C9CD534B35BBD0",
+      "guid": "2190a0e4-be3f-4dfe-aac0-830610c0a06f",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 3,
+    "rangeRequestCount": 2,
+    "requests": [
+      {
+        "id": 14,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5551,
+        "state": "aborted"
+      },
+      {
+        "id": 15,
+        "range": "bytes=11184810-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5545,
+        "state": "aborted"
+      },
+      {
+        "id": 16,
+        "range": "bytes=22369620-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11184812,
+        "durationMs": 5545,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:37:28.687Z"
+  },
+  {
+    "trial": 9,
+    "arm": "A",
+    "flag": "desktop default",
+    "downloadMs": 16787,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "7ddcec7e-d3cb-47d7-a0ec-ddbb2f7bbb5b",
+    "willBegin": {
+      "frameId": "11F0597895C4CED96ED449D1A8AFA2AD",
+      "guid": "7ddcec7e-d3cb-47d7-a0ec-ddbb2f7bbb5b",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 1,
+    "rangeRequestCount": 0,
+    "requests": [
+      {
+        "id": 17,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 33554432,
+        "durationMs": 16672,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:37:48.342Z"
+  },
+  {
+    "trial": 10,
+    "arm": "B",
+    "flag": "--enable-features=ParallelDownloading",
+    "downloadMs": 5854,
+    "downloadState": "completed",
+    "totalBytes": 33554432,
+    "receivedBytes": 33554432,
+    "guid": "cd9ba219-8560-43c1-8e4d-d5e59fe153db",
+    "willBegin": {
+      "frameId": "F4B52B9F8A48C4A34833E282BBA7587F",
+      "guid": "cd9ba219-8560-43c1-8e4d-d5e59fe153db",
+      "url": "http://127.0.0.1:8765/file",
+      "suggestedFilename": "parallel-test.bin"
+    },
+    "file": [
+      {
+        "name": "parallel-test.bin",
+        "size": 33554432
+      }
+    ],
+    "requestCount": 3,
+    "rangeRequestCount": 2,
+    "requests": [
+      {
+        "id": 18,
+        "range": null,
+        "ifRange": null,
+        "status": 200,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5555,
+        "state": "aborted"
+      },
+      {
+        "id": 19,
+        "range": "bytes=11184810-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11272192,
+        "durationMs": 5558,
+        "state": "aborted"
+      },
+      {
+        "id": 20,
+        "range": "bytes=22369620-",
+        "ifRange": null,
+        "status": 206,
+        "httpVersion": "1.1",
+        "bytes": 11184812,
+        "durationMs": 5556,
+        "state": "finished"
+      }
+    ],
+    "timestamp": "2026-12-22T01:37:56.953Z"
+  }
+]

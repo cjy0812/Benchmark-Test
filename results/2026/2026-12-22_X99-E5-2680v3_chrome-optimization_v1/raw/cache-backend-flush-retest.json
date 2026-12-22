@@ -1,0 +1,212 @@
+[
+  {
+    "trial": 1,
+    "arm": "A",
+    "backend": "default",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 341.20000000298023,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 259.20000000298023,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:46.264Z"
+  },
+  {
+    "trial": 2,
+    "arm": "C",
+    "backend": "sql",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 274.1000000014901,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 171.60000000149012,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:51.656Z"
+  },
+  {
+    "trial": 3,
+    "arm": "C",
+    "backend": "sql",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 271.79999999701977,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 166.39999999850988,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:57.066Z"
+  },
+  {
+    "trial": 4,
+    "arm": "A",
+    "backend": "default",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 310.20000000298023,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 245.59999999403954,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:02.616Z"
+  },
+  {
+    "trial": 5,
+    "arm": "C",
+    "backend": "sql",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 267,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 169,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:07.969Z"
+  },
+  {
+    "trial": 6,
+    "arm": "A",
+    "backend": "default",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 294.8999999985099,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 236,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:13.326Z"
+  },
+  {
+    "trial": 7,
+    "arm": "A",
+    "backend": "default",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 291.3999999985099,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 236.60000000149012,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:18.632Z"
+  },
+  {
+    "trial": 8,
+    "arm": "C",
+    "backend": "sql",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 231.5,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 164.20000000298023,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:24.036Z"
+  },
+  {
+    "trial": 9,
+    "arm": "C",
+    "backend": "sql",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 246.70000000298023,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 160.60000000149012,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:29.333Z"
+  },
+  {
+    "trial": 10,
+    "arm": "A",
+    "backend": "default",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 292.5,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 234.19999999552965,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:45:34.725Z"
+  }
+]

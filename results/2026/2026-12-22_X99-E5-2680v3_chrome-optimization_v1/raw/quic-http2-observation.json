@@ -1,0 +1,262 @@
+[
+  {
+    "trial": 1,
+    "arm": "A",
+    "flag": "--enable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 1041,
+    "secondMs": 183,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 977.2999999970198,
+      "dom": 1031.2999999970198,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 134.39999999850988,
+      "dom": 174.29999999701977,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:12.320Z"
+  },
+  {
+    "trial": 2,
+    "arm": "B",
+    "flag": "--disable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 972,
+    "secondMs": 179,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 910.3000000044703,
+      "dom": 965.5,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 135.20000000298023,
+      "dom": 170.90000000596046,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:18.503Z"
+  },
+  {
+    "trial": 3,
+    "arm": "B",
+    "flag": "--disable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 964,
+    "secondMs": 187,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 888.8999999985099,
+      "dom": 954.6000000014901,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 137.30000000447035,
+      "dom": 178.20000000298023,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:24.644Z"
+  },
+  {
+    "trial": 4,
+    "arm": "A",
+    "flag": "--enable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 943,
+    "secondMs": 175,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 880.4000000059605,
+      "dom": 936.6000000014901,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 128.30000000447035,
+      "dom": 168.80000000447035,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:30.853Z"
+  },
+  {
+    "trial": 5,
+    "arm": "A",
+    "flag": "--enable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 960,
+    "secondMs": 180,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 876.6000000014901,
+      "dom": 952.7000000029802,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 135.20000000298023,
+      "dom": 169.89999999850988,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:36.987Z"
+  },
+  {
+    "trial": 6,
+    "arm": "B",
+    "flag": "--disable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 585,
+    "secondMs": 664,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 518.8000000044703,
+      "dom": 579.1000000014901,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 612.8999999985099,
+      "dom": 657,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:43.275Z"
+  },
+  {
+    "trial": 7,
+    "arm": "B",
+    "flag": "--disable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 879,
+    "secondMs": 200,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 793.7000000029802,
+      "dom": 874.3999999985099,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 164.60000000149012,
+      "dom": 193.69999999552965,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:49.394Z"
+  },
+  {
+    "trial": 8,
+    "arm": "A",
+    "flag": "--enable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 946,
+    "secondMs": 175,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 865,
+      "dom": 936.7000000029802,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 134.29999999701977,
+      "dom": 167.69999999552965,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:32:55.533Z"
+  },
+  {
+    "trial": 9,
+    "arm": "A",
+    "flag": "--enable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 901,
+    "secondMs": 176,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 816.5,
+      "dom": 895.7999999970198,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 132.20000000298023,
+      "dom": 165.30000000447035,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:33:01.700Z"
+  },
+  {
+    "trial": 10,
+    "arm": "B",
+    "flag": "--disable-quic",
+    "status1": 200,
+    "status2": 200,
+    "firstMs": 586,
+    "secondMs": 584,
+    "altSvc": "h3=\":443\"; ma=86400",
+    "first": {
+      "protocol": "h2",
+      "ttfb": 508.6000000014901,
+      "dom": 580.7000000029802,
+      "load": 0,
+      "transfer": 13682
+    },
+    "second": {
+      "protocol": "h2",
+      "ttfb": 538.6999999955297,
+      "dom": 577.2999999970198,
+      "load": 0,
+      "transfer": 13682
+    },
+    "title": "QUIC | Cloudflare",
+    "timestamp": "2026-12-22T01:33:07.822Z"
+  }
+]

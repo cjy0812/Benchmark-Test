@@ -1,0 +1,102 @@
+[
+  {
+    "trial": 1,
+    "backend": "simple",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 261.19999999552965,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 147.5,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:43:59.625Z"
+  },
+  {
+    "trial": 2,
+    "backend": "simple",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 213.10000000149012,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 154.10000000149012,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:05.158Z"
+  },
+  {
+    "trial": 3,
+    "backend": "simple",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 260.80000000447035,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 153.60000000149012,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:10.548Z"
+  },
+  {
+    "trial": 4,
+    "backend": "simple",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 261.5,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 163.89999999850988,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:15.834Z"
+  },
+  {
+    "trial": 5,
+    "backend": "simple",
+    "flushWaitMs": 2000,
+    "cold": {
+      "jsDurationMs": 255,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632
+    },
+    "warm": {
+      "jsDurationMs": 140.5,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0
+    },
+    "coldServerRequests": 64,
+    "warmServerRequests": 0,
+    "timestamp": "2026-12-22T01:44:21.109Z"
+  }
+]

@@ -1,0 +1,65 @@
+[
+  {
+    "trial": 1,
+    "arm": "A",
+    "error": "Error: net::ERR_QUIC_PROTOCOL_ERROR at https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "trial": 2,
+    "arm": "B",
+    "status": 200,
+    "protocol": "h2",
+    "metrics": {
+      "protocol": "h2",
+      "ttfb": 521.3999999985099,
+      "dom": 532,
+      "transfer": 570
+    },
+    "altSvc": null,
+    "server": "cloudflare",
+    "elapsedMs": 558,
+    "timestamp": "2026-12-22T02:24:15.378Z"
+  },
+  {
+    "trial": 3,
+    "arm": "B",
+    "status": 200,
+    "protocol": "h2",
+    "metrics": {
+      "protocol": "h2",
+      "ttfb": 794.8000000044703,
+      "dom": 805.8999999985099,
+      "transfer": 563
+    },
+    "altSvc": null,
+    "server": "cloudflare",
+    "elapsedMs": 834,
+    "timestamp": "2026-12-22T02:24:17.250Z"
+  },
+  {
+    "trial": 4,
+    "arm": "A",
+    "error": "Error: net::ERR_QUIC_PROTOCOL_ERROR at https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "trial": 5,
+    "arm": "A",
+    "error": "Error: net::ERR_QUIC_PROTOCOL_ERROR at https://www.cloudflare.com/cdn-cgi/trace"
+  },
+  {
+    "trial": 6,
+    "arm": "B",
+    "status": 200,
+    "protocol": "h2",
+    "metrics": {
+      "protocol": "h2",
+      "ttfb": 474.5,
+      "dom": 484.79999999701977,
+      "transfer": 567
+    },
+    "altSvc": null,
+    "server": "cloudflare",
+    "elapsedMs": 512,
+    "timestamp": "2026-12-22T02:24:29.886Z"
+  }
+]

@@ -1,0 +1,2242 @@
+[
+  {
+    "trial": 1,
+    "arm": "A",
+    "backend": "default",
+    "featureArg": "Chrome default (Windows platform default)",
+    "cold": {
+      "jsDurationMs": 363.3999999985099,
+      "bytes": 33554432,
+      "navigationMs": 26,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 24.700000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 27.299999997019768
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 37.69999999552965
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 244.79999999701977,
+      "bytes": 33554432,
+      "navigationMs": 23.5,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 131
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 139.5
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 140.59999999403954
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "data_0",
+        "size": 45056
+      },
+      {
+        "name": "data_1",
+        "size": 270336
+      },
+      {
+        "name": "data_2",
+        "size": 8192
+      },
+      {
+        "name": "data_3",
+        "size": 8192
+      },
+      {
+        "name": "f_000001",
+        "size": 524288
+      },
+      {
+        "name": "f_000002",
+        "size": 524288
+      },
+      {
+        "name": "f_000003",
+        "size": 524288
+      },
+      {
+        "name": "f_000004",
+        "size": 524288
+      },
+      {
+        "name": "f_000005",
+        "size": 524288
+      },
+      {
+        "name": "f_000006",
+        "size": 524288
+      },
+      {
+        "name": "f_000007",
+        "size": 524288
+      },
+      {
+        "name": "f_000008",
+        "size": 524288
+      },
+      {
+        "name": "f_000009",
+        "size": 524288
+      },
+      {
+        "name": "f_00000a",
+        "size": 524288
+      },
+      {
+        "name": "f_00000b",
+        "size": 524288
+      },
+      {
+        "name": "f_00000c",
+        "size": 524288
+      },
+      {
+        "name": "f_00000d",
+        "size": 524288
+      },
+      {
+        "name": "f_00000e",
+        "size": 524288
+      },
+      {
+        "name": "f_00000f",
+        "size": 524288
+      },
+      {
+        "name": "f_000010",
+        "size": 524288
+      },
+      {
+        "name": "f_000011",
+        "size": 524288
+      },
+      {
+        "name": "f_000012",
+        "size": 524288
+      },
+      {
+        "name": "f_000013",
+        "size": 524288
+      },
+      {
+        "name": "f_000014",
+        "size": 524288
+      },
+      {
+        "name": "f_000015",
+        "size": 524288
+      },
+      {
+        "name": "f_000016",
+        "size": 524288
+      },
+      {
+        "name": "f_000017",
+        "size": 524288
+      },
+      {
+        "name": "f_000018",
+        "size": 524288
+      },
+      {
+        "name": "f_000019",
+        "size": 524288
+      },
+      {
+        "name": "f_00001a",
+        "size": 524288
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:22.117Z"
+  },
+  {
+    "trial": 2,
+    "arm": "B",
+    "backend": "simple",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/simple",
+    "cold": {
+      "jsDurationMs": 260.3999999985099,
+      "bytes": 33554432,
+      "navigationMs": 33.80000000447035,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 22.700000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 15.699999995529652
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 18.399999998509884
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 157.39999999850988,
+      "bytes": 33554432,
+      "navigationMs": 24.100000001490116,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.300000004470348
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.199999995529652
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.5999999940395355
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "0097485e386b3578_0",
+        "size": 524775
+      },
+      {
+        "name": "0108fce346b09869_0",
+        "size": 524775
+      },
+      {
+        "name": "038be86ae24659f4_0",
+        "size": 524775
+      },
+      {
+        "name": "0b5d05962ad99b6a_0",
+        "size": 524775
+      },
+      {
+        "name": "0e079b88fe5cad2c_0",
+        "size": 524775
+      },
+      {
+        "name": "136e9c6ce316d10b_0",
+        "size": 524775
+      },
+      {
+        "name": "18618409778c8ca2_0",
+        "size": 524775
+      },
+      {
+        "name": "21b3df488098d3f5_0",
+        "size": 524775
+      },
+      {
+        "name": "23ec81301553b81c_0",
+        "size": 524774
+      },
+      {
+        "name": "2c674feb255649c6_0",
+        "size": 524775
+      },
+      {
+        "name": "2ca23e537b6e1f6e_0",
+        "size": 524775
+      },
+      {
+        "name": "2d287656d41e979b_0",
+        "size": 524775
+      },
+      {
+        "name": "2d8c991537c745f9_0",
+        "size": 524775
+      },
+      {
+        "name": "2fed7e806266b4dd_0",
+        "size": 524775
+      },
+      {
+        "name": "36a01417c37a9866_0",
+        "size": 524775
+      },
+      {
+        "name": "3f3579aa20a0cee5_0",
+        "size": 524775
+      },
+      {
+        "name": "4117623ffeeb032c_0",
+        "size": 524775
+      },
+      {
+        "name": "4ae101ee8826bc4b_0",
+        "size": 524775
+      },
+      {
+        "name": "52c6e8bd0bebc337_0",
+        "size": 524774
+      },
+      {
+        "name": "550e401a3a7a5a0f_0",
+        "size": 524775
+      },
+      {
+        "name": "57ef73864d2e9105_0",
+        "size": 524775
+      },
+      {
+        "name": "583e526a52589426_0",
+        "size": 524775
+      },
+      {
+        "name": "59b40eaef79680e8_0",
+        "size": 524775
+      },
+      {
+        "name": "5e4b37413d0ebf8d_0",
+        "size": 524775
+      },
+      {
+        "name": "5eda0d722c642b22_0",
+        "size": 524774
+      },
+      {
+        "name": "5f7498488b7c5551_0",
+        "size": 524775
+      },
+      {
+        "name": "69868b33704078a6_0",
+        "size": 524775
+      },
+      {
+        "name": "6a873ee78bb447f5_0",
+        "size": 524774
+      },
+      {
+        "name": "7218bb53f1d9ed8f_0",
+        "size": 524774
+      },
+      {
+        "name": "72fdb5104553338a_0",
+        "size": 524775
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:25.318Z"
+  },
+  {
+    "trial": 3,
+    "arm": "C",
+    "backend": "sql",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/sql",
+    "cold": {
+      "jsDurationMs": 193.89999999850988,
+      "bytes": 33554432,
+      "navigationMs": 25.299999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 11.100000001490116
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 20.600000001490116
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.5
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 164.69999999552965,
+      "bytes": 33554432,
+      "navigationMs": 34.79999999701977,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.700000002980232
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "index",
+        "size": 17
+      },
+      {
+        "name": "sqldb0",
+        "size": 10567680
+      },
+      {
+        "name": "sqldb0-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb1",
+        "size": 14254080
+      },
+      {
+        "name": "sqldb1-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb2",
+        "size": 8986624
+      },
+      {
+        "name": "sqldb2-journal",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:28.590Z"
+  },
+  {
+    "trial": 4,
+    "arm": "C",
+    "backend": "sql",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/sql",
+    "cold": {
+      "jsDurationMs": 257.5,
+      "bytes": 33554432,
+      "navigationMs": 23.19999999552965,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 15.900000005960464
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.600000001490116
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.799999997019768
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 166.20000000298023,
+      "bytes": 33554432,
+      "navigationMs": 30.899999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4.700000002980232
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4.799999997019768
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.5
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "index",
+        "size": 17
+      },
+      {
+        "name": "sqldb0",
+        "size": 10567680
+      },
+      {
+        "name": "sqldb0-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb1",
+        "size": 14254080
+      },
+      {
+        "name": "sqldb1-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb2",
+        "size": 8990720
+      },
+      {
+        "name": "sqldb2-journal",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:31.792Z"
+  },
+  {
+    "trial": 5,
+    "arm": "B",
+    "backend": "simple",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/simple",
+    "cold": {
+      "jsDurationMs": 235.20000000298023,
+      "bytes": 33554432,
+      "navigationMs": 27.80000000447035,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 18.600000001490116
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 18.399999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 22.799999997019768
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 144.20000000298023,
+      "bytes": 33554432,
+      "navigationMs": 24.299999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.100000001490116
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.299999997019768
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.5
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "0097485e386b3578_0",
+        "size": 524775
+      },
+      {
+        "name": "0108fce346b09869_0",
+        "size": 524775
+      },
+      {
+        "name": "038be86ae24659f4_0",
+        "size": 524775
+      },
+      {
+        "name": "0b5d05962ad99b6a_0",
+        "size": 524775
+      },
+      {
+        "name": "0e079b88fe5cad2c_0",
+        "size": 524775
+      },
+      {
+        "name": "136e9c6ce316d10b_0",
+        "size": 524775
+      },
+      {
+        "name": "18618409778c8ca2_0",
+        "size": 524775
+      },
+      {
+        "name": "21b3df488098d3f5_0",
+        "size": 524775
+      },
+      {
+        "name": "23ec81301553b81c_0",
+        "size": 524774
+      },
+      {
+        "name": "2c674feb255649c6_0",
+        "size": 524775
+      },
+      {
+        "name": "2ca23e537b6e1f6e_0",
+        "size": 524775
+      },
+      {
+        "name": "2d287656d41e979b_0",
+        "size": 524775
+      },
+      {
+        "name": "2d8c991537c745f9_0",
+        "size": 524775
+      },
+      {
+        "name": "2fed7e806266b4dd_0",
+        "size": 524775
+      },
+      {
+        "name": "36a01417c37a9866_0",
+        "size": 524775
+      },
+      {
+        "name": "3f3579aa20a0cee5_0",
+        "size": 524775
+      },
+      {
+        "name": "4117623ffeeb032c_0",
+        "size": 524775
+      },
+      {
+        "name": "4ae101ee8826bc4b_0",
+        "size": 524775
+      },
+      {
+        "name": "52c6e8bd0bebc337_0",
+        "size": 524774
+      },
+      {
+        "name": "550e401a3a7a5a0f_0",
+        "size": 524775
+      },
+      {
+        "name": "57ef73864d2e9105_0",
+        "size": 524775
+      },
+      {
+        "name": "583e526a52589426_0",
+        "size": 524775
+      },
+      {
+        "name": "59b40eaef79680e8_0",
+        "size": 524775
+      },
+      {
+        "name": "5e4b37413d0ebf8d_0",
+        "size": 524775
+      },
+      {
+        "name": "5eda0d722c642b22_0",
+        "size": 524774
+      },
+      {
+        "name": "5f7498488b7c5551_0",
+        "size": 524775
+      },
+      {
+        "name": "69868b33704078a6_0",
+        "size": 524775
+      },
+      {
+        "name": "6a873ee78bb447f5_0",
+        "size": 524774
+      },
+      {
+        "name": "7218bb53f1d9ed8f_0",
+        "size": 524774
+      },
+      {
+        "name": "72fdb5104553338a_0",
+        "size": 524775
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:35.137Z"
+  },
+  {
+    "trial": 6,
+    "arm": "A",
+    "backend": "default",
+    "featureArg": "Chrome default (Windows platform default)",
+    "cold": {
+      "jsDurationMs": 300.5,
+      "bytes": 33554432,
+      "navigationMs": 23.899999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.600000001490116
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 22.5
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 24
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 243.20000000298023,
+      "bytes": 33554432,
+      "navigationMs": 21.799999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 125.80000000447035
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 132
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 138.29999999701977
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "data_0",
+        "size": 45056
+      },
+      {
+        "name": "data_1",
+        "size": 270336
+      },
+      {
+        "name": "data_2",
+        "size": 8192
+      },
+      {
+        "name": "data_3",
+        "size": 8192
+      },
+      {
+        "name": "f_000001",
+        "size": 524288
+      },
+      {
+        "name": "f_000002",
+        "size": 524288
+      },
+      {
+        "name": "f_000003",
+        "size": 524288
+      },
+      {
+        "name": "f_000004",
+        "size": 524288
+      },
+      {
+        "name": "f_000005",
+        "size": 524288
+      },
+      {
+        "name": "f_000006",
+        "size": 524288
+      },
+      {
+        "name": "f_000007",
+        "size": 524288
+      },
+      {
+        "name": "f_000008",
+        "size": 524288
+      },
+      {
+        "name": "f_000009",
+        "size": 524288
+      },
+      {
+        "name": "f_00000a",
+        "size": 524288
+      },
+      {
+        "name": "f_00000b",
+        "size": 524288
+      },
+      {
+        "name": "f_00000c",
+        "size": 524288
+      },
+      {
+        "name": "f_00000d",
+        "size": 524288
+      },
+      {
+        "name": "f_00000e",
+        "size": 524288
+      },
+      {
+        "name": "f_00000f",
+        "size": 524288
+      },
+      {
+        "name": "f_000010",
+        "size": 524288
+      },
+      {
+        "name": "f_000011",
+        "size": 524288
+      },
+      {
+        "name": "f_000012",
+        "size": 524288
+      },
+      {
+        "name": "f_000013",
+        "size": 524288
+      },
+      {
+        "name": "f_000014",
+        "size": 524288
+      },
+      {
+        "name": "f_000015",
+        "size": 524288
+      },
+      {
+        "name": "f_000016",
+        "size": 524288
+      },
+      {
+        "name": "f_000017",
+        "size": 524288
+      },
+      {
+        "name": "f_000018",
+        "size": 524288
+      },
+      {
+        "name": "f_000019",
+        "size": 524288
+      },
+      {
+        "name": "f_00001a",
+        "size": 524288
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:38.659Z"
+  },
+  {
+    "trial": 7,
+    "arm": "B",
+    "backend": "simple",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/simple",
+    "cold": {
+      "jsDurationMs": 250.29999999701977,
+      "bytes": 33554432,
+      "navigationMs": 21.299999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 16.700000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 14.699999995529652
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 45.900000005960464
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 140.5,
+      "bytes": 33554432,
+      "navigationMs": 23.19999999552965,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.200000002980232
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.5
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.9000000059604645
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "0097485e386b3578_0",
+        "size": 524775
+      },
+      {
+        "name": "0108fce346b09869_0",
+        "size": 524775
+      },
+      {
+        "name": "038be86ae24659f4_0",
+        "size": 524775
+      },
+      {
+        "name": "0b5d05962ad99b6a_0",
+        "size": 524775
+      },
+      {
+        "name": "0e079b88fe5cad2c_0",
+        "size": 524775
+      },
+      {
+        "name": "136e9c6ce316d10b_0",
+        "size": 524775
+      },
+      {
+        "name": "18618409778c8ca2_0",
+        "size": 524775
+      },
+      {
+        "name": "21b3df488098d3f5_0",
+        "size": 524775
+      },
+      {
+        "name": "23ec81301553b81c_0",
+        "size": 524774
+      },
+      {
+        "name": "2c674feb255649c6_0",
+        "size": 524775
+      },
+      {
+        "name": "2ca23e537b6e1f6e_0",
+        "size": 524775
+      },
+      {
+        "name": "2d287656d41e979b_0",
+        "size": 524775
+      },
+      {
+        "name": "2d8c991537c745f9_0",
+        "size": 524775
+      },
+      {
+        "name": "2fed7e806266b4dd_0",
+        "size": 524775
+      },
+      {
+        "name": "36a01417c37a9866_0",
+        "size": 524775
+      },
+      {
+        "name": "3f3579aa20a0cee5_0",
+        "size": 524775
+      },
+      {
+        "name": "4117623ffeeb032c_0",
+        "size": 524775
+      },
+      {
+        "name": "4ae101ee8826bc4b_0",
+        "size": 524775
+      },
+      {
+        "name": "52c6e8bd0bebc337_0",
+        "size": 524774
+      },
+      {
+        "name": "550e401a3a7a5a0f_0",
+        "size": 524775
+      },
+      {
+        "name": "57ef73864d2e9105_0",
+        "size": 524775
+      },
+      {
+        "name": "583e526a52589426_0",
+        "size": 524775
+      },
+      {
+        "name": "59b40eaef79680e8_0",
+        "size": 524775
+      },
+      {
+        "name": "5e4b37413d0ebf8d_0",
+        "size": 524775
+      },
+      {
+        "name": "5eda0d722c642b22_0",
+        "size": 524774
+      },
+      {
+        "name": "5f7498488b7c5551_0",
+        "size": 524775
+      },
+      {
+        "name": "69868b33704078a6_0",
+        "size": 524775
+      },
+      {
+        "name": "6a873ee78bb447f5_0",
+        "size": 524774
+      },
+      {
+        "name": "7218bb53f1d9ed8f_0",
+        "size": 524774
+      },
+      {
+        "name": "72fdb5104553338a_0",
+        "size": 524775
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:42.009Z"
+  },
+  {
+    "trial": 8,
+    "arm": "C",
+    "backend": "sql",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/sql",
+    "cold": {
+      "jsDurationMs": 216,
+      "bytes": 33554432,
+      "navigationMs": 29.200000002980232,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 8.899999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 14.5
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 9.299999997019768
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 161.39999999850988,
+      "bytes": 33554432,
+      "navigationMs": 22.299999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.399999998509884
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5.399999998509884
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 6.200000002980232
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "index",
+        "size": 17
+      },
+      {
+        "name": "sqldb0",
+        "size": 10567680
+      },
+      {
+        "name": "sqldb0-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb1",
+        "size": 14254080
+      },
+      {
+        "name": "sqldb1-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb2",
+        "size": 8986624
+      },
+      {
+        "name": "sqldb2-journal",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:45.207Z"
+  },
+  {
+    "trial": 9,
+    "arm": "A",
+    "backend": "default",
+    "featureArg": "Chrome default (Windows platform default)",
+    "cold": {
+      "jsDurationMs": 295.29999999701977,
+      "bytes": 33554432,
+      "navigationMs": 23.799999997019768,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.19999999552965
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.099999994039536
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.5
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 237.60000000149012,
+      "bytes": 33554432,
+      "navigationMs": 22,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 127.29999999701977
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 134.80000000447035
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 138.5
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "data_0",
+        "size": 45056
+      },
+      {
+        "name": "data_1",
+        "size": 270336
+      },
+      {
+        "name": "data_2",
+        "size": 8192
+      },
+      {
+        "name": "data_3",
+        "size": 8192
+      },
+      {
+        "name": "f_000001",
+        "size": 524288
+      },
+      {
+        "name": "f_000002",
+        "size": 524288
+      },
+      {
+        "name": "f_000003",
+        "size": 524288
+      },
+      {
+        "name": "f_000004",
+        "size": 524288
+      },
+      {
+        "name": "f_000005",
+        "size": 524288
+      },
+      {
+        "name": "f_000006",
+        "size": 524288
+      },
+      {
+        "name": "f_000007",
+        "size": 524288
+      },
+      {
+        "name": "f_000008",
+        "size": 524288
+      },
+      {
+        "name": "f_000009",
+        "size": 524288
+      },
+      {
+        "name": "f_00000a",
+        "size": 524288
+      },
+      {
+        "name": "f_00000b",
+        "size": 524288
+      },
+      {
+        "name": "f_00000c",
+        "size": 524288
+      },
+      {
+        "name": "f_00000d",
+        "size": 524288
+      },
+      {
+        "name": "f_00000e",
+        "size": 524288
+      },
+      {
+        "name": "f_00000f",
+        "size": 524288
+      },
+      {
+        "name": "f_000010",
+        "size": 524288
+      },
+      {
+        "name": "f_000011",
+        "size": 524288
+      },
+      {
+        "name": "f_000012",
+        "size": 524288
+      },
+      {
+        "name": "f_000013",
+        "size": 524288
+      },
+      {
+        "name": "f_000014",
+        "size": 524288
+      },
+      {
+        "name": "f_000015",
+        "size": 524288
+      },
+      {
+        "name": "f_000016",
+        "size": 524288
+      },
+      {
+        "name": "f_000017",
+        "size": 524288
+      },
+      {
+        "name": "f_000018",
+        "size": 524288
+      },
+      {
+        "name": "f_000019",
+        "size": 524288
+      },
+      {
+        "name": "f_00001a",
+        "size": 524288
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:48.610Z"
+  },
+  {
+    "trial": 10,
+    "arm": "A",
+    "backend": "default",
+    "featureArg": "Chrome default (Windows platform default)",
+    "cold": {
+      "jsDurationMs": 302.79999999701977,
+      "bytes": 33554432,
+      "navigationMs": 59.399999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.899999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.799999997019768
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 22
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 235.10000000149012,
+      "bytes": 33554432,
+      "navigationMs": 22.899999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 124.10000000149012
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 131.39999999850988
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 133.39999999850988
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "data_0",
+        "size": 45056
+      },
+      {
+        "name": "data_1",
+        "size": 270336
+      },
+      {
+        "name": "data_2",
+        "size": 8192
+      },
+      {
+        "name": "data_3",
+        "size": 8192
+      },
+      {
+        "name": "f_000001",
+        "size": 524288
+      },
+      {
+        "name": "f_000002",
+        "size": 524288
+      },
+      {
+        "name": "f_000003",
+        "size": 524288
+      },
+      {
+        "name": "f_000004",
+        "size": 524288
+      },
+      {
+        "name": "f_000005",
+        "size": 524288
+      },
+      {
+        "name": "f_000006",
+        "size": 524288
+      },
+      {
+        "name": "f_000007",
+        "size": 524288
+      },
+      {
+        "name": "f_000008",
+        "size": 524288
+      },
+      {
+        "name": "f_000009",
+        "size": 524288
+      },
+      {
+        "name": "f_00000a",
+        "size": 524288
+      },
+      {
+        "name": "f_00000b",
+        "size": 524288
+      },
+      {
+        "name": "f_00000c",
+        "size": 524288
+      },
+      {
+        "name": "f_00000d",
+        "size": 524288
+      },
+      {
+        "name": "f_00000e",
+        "size": 524288
+      },
+      {
+        "name": "f_00000f",
+        "size": 524288
+      },
+      {
+        "name": "f_000010",
+        "size": 524288
+      },
+      {
+        "name": "f_000011",
+        "size": 524288
+      },
+      {
+        "name": "f_000012",
+        "size": 524288
+      },
+      {
+        "name": "f_000013",
+        "size": 524288
+      },
+      {
+        "name": "f_000014",
+        "size": 524288
+      },
+      {
+        "name": "f_000015",
+        "size": 524288
+      },
+      {
+        "name": "f_000016",
+        "size": 524288
+      },
+      {
+        "name": "f_000017",
+        "size": 524288
+      },
+      {
+        "name": "f_000018",
+        "size": 524288
+      },
+      {
+        "name": "f_000019",
+        "size": 524288
+      },
+      {
+        "name": "f_00001a",
+        "size": 524288
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:51.953Z"
+  },
+  {
+    "trial": 11,
+    "arm": "C",
+    "backend": "sql",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/sql",
+    "cold": {
+      "jsDurationMs": 237.89999999850988,
+      "bytes": 33554432,
+      "navigationMs": 22.599999994039536,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 10.099999994039536
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 18.700000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 14.5
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 170.29999999701977,
+      "bytes": 33554432,
+      "navigationMs": 23.599999994039536,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 6.699999995529652
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 6.899999998509884
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 7.699999995529652
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "index",
+        "size": 17
+      },
+      {
+        "name": "sqldb0",
+        "size": 10567680
+      },
+      {
+        "name": "sqldb0-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb1",
+        "size": 14254080
+      },
+      {
+        "name": "sqldb1-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb2",
+        "size": 8986624
+      },
+      {
+        "name": "sqldb2-journal",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:42:55.201Z"
+  },
+  {
+    "trial": 12,
+    "arm": "B",
+    "backend": "simple",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/simple",
+    "cold": {
+      "jsDurationMs": 229.5,
+      "bytes": 33554432,
+      "navigationMs": 21.399999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 14.399999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 15.399999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 23.80000000447035
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 7670.29999999702,
+      "bytes": 33554432,
+      "navigationMs": 21.69999999552965,
+      "resourceCount": 64,
+      "cacheHitCount": 14,
+      "networkCount": 50,
+      "transferBytes": 26229400,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 10.800000004470348
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 10.799999997019768
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 10.799999997019768
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 50,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "4ae101ee8826bc4b_0",
+        "size": 524775
+      },
+      {
+        "name": "57ef73864d2e9105_0",
+        "size": 524775
+      },
+      {
+        "name": "5f7498488b7c5551_0",
+        "size": 524775
+      },
+      {
+        "name": "848c91042b083a03_0",
+        "size": 524775
+      },
+      {
+        "name": "91a2f2e60a2cde7c_0",
+        "size": 524775
+      },
+      {
+        "name": "9aff0e1ff1742ee0_0",
+        "size": 3724
+      },
+      {
+        "name": "9e30f3ac024204b8_0",
+        "size": 524775
+      },
+      {
+        "name": "adddd198b0ee6faf_0",
+        "size": 524775
+      },
+      {
+        "name": "b071ce3cffbf1dbc_0",
+        "size": 524774
+      },
+      {
+        "name": "b26f1071c3652f86_0",
+        "size": 524774
+      },
+      {
+        "name": "b41ea579b049b907_0",
+        "size": 524775
+      },
+      {
+        "name": "b8849f9531f7f4ea_0",
+        "size": 524775
+      },
+      {
+        "name": "d2ea2986e3ca5043_0",
+        "size": 524775
+      },
+      {
+        "name": "index",
+        "size": 24
+      },
+      {
+        "name": "index-dir",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:43:05.969Z"
+  },
+  {
+    "trial": 13,
+    "arm": "C",
+    "backend": "sql",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/sql",
+    "cold": {
+      "jsDurationMs": 229.69999999552965,
+      "bytes": 33554432,
+      "navigationMs": 22.399999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.69999999552965
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 19.899999998509884
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 21.600000001490116
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 167.39999999850988,
+      "bytes": 33554432,
+      "navigationMs": 22.700000002980232,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4.699999995529652
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "index",
+        "size": 17
+      },
+      {
+        "name": "sqldb0",
+        "size": 10567680
+      },
+      {
+        "name": "sqldb0-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb1",
+        "size": 14254080
+      },
+      {
+        "name": "sqldb1-journal",
+        "size": 0
+      },
+      {
+        "name": "sqldb2",
+        "size": 8986624
+      },
+      {
+        "name": "sqldb2-journal",
+        "size": 0
+      }
+    ],
+    "timestamp": "2026-12-22T01:43:13.047Z"
+  },
+  {
+    "trial": 14,
+    "arm": "A",
+    "backend": "default",
+    "featureArg": "Chrome default (Windows platform default)",
+    "cold": {
+      "jsDurationMs": 307.6000000014901,
+      "bytes": 33554432,
+      "navigationMs": 21.5,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.200000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 20.30000000447035
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 41.29999999701977
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 243.20000000298023,
+      "bytes": 33554432,
+      "navigationMs": 23.899999998509884,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 126.80000000447035
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 136.89999999850988
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 139.30000000447035
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "data_0",
+        "size": 45056
+      },
+      {
+        "name": "data_1",
+        "size": 270336
+      },
+      {
+        "name": "data_2",
+        "size": 8192
+      },
+      {
+        "name": "data_3",
+        "size": 8192
+      },
+      {
+        "name": "f_000001",
+        "size": 524288
+      },
+      {
+        "name": "f_000002",
+        "size": 524288
+      },
+      {
+        "name": "f_000003",
+        "size": 524288
+      },
+      {
+        "name": "f_000004",
+        "size": 524288
+      },
+      {
+        "name": "f_000005",
+        "size": 524288
+      },
+      {
+        "name": "f_000006",
+        "size": 524288
+      },
+      {
+        "name": "f_000007",
+        "size": 524288
+      },
+      {
+        "name": "f_000008",
+        "size": 524288
+      },
+      {
+        "name": "f_000009",
+        "size": 524288
+      },
+      {
+        "name": "f_00000a",
+        "size": 524288
+      },
+      {
+        "name": "f_00000b",
+        "size": 524288
+      },
+      {
+        "name": "f_00000c",
+        "size": 524288
+      },
+      {
+        "name": "f_00000d",
+        "size": 524288
+      },
+      {
+        "name": "f_00000e",
+        "size": 524288
+      },
+      {
+        "name": "f_00000f",
+        "size": 524288
+      },
+      {
+        "name": "f_000010",
+        "size": 524288
+      },
+      {
+        "name": "f_000011",
+        "size": 524288
+      },
+      {
+        "name": "f_000012",
+        "size": 524288
+      },
+      {
+        "name": "f_000013",
+        "size": 524288
+      },
+      {
+        "name": "f_000014",
+        "size": 524288
+      },
+      {
+        "name": "f_000015",
+        "size": 524288
+      },
+      {
+        "name": "f_000016",
+        "size": 524288
+      },
+      {
+        "name": "f_000017",
+        "size": 524288
+      },
+      {
+        "name": "f_000018",
+        "size": 524288
+      },
+      {
+        "name": "f_000019",
+        "size": 524288
+      },
+      {
+        "name": "f_00001a",
+        "size": 524288
+      }
+    ],
+    "timestamp": "2026-12-22T01:43:16.385Z"
+  },
+  {
+    "trial": 15,
+    "arm": "B",
+    "backend": "simple",
+    "featureArg": "--enable-features=DiskCacheBackendExperiment:backend/simple",
+    "cold": {
+      "jsDurationMs": 230.69999999552965,
+      "bytes": 33554432,
+      "navigationMs": 21.099999994039536,
+      "resourceCount": 64,
+      "cacheHitCount": 0,
+      "networkCount": 64,
+      "transferBytes": 33573632,
+      "resourceSample": [
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 16.700000002980232
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 16.69999999552965
+        },
+        {
+          "transfer": 524588,
+          "encoded": 524288,
+          "duration": 17.100000001490116
+        }
+      ]
+    },
+    "warm": {
+      "jsDurationMs": 140,
+      "bytes": 33554432,
+      "navigationMs": 23.200000002980232,
+      "resourceCount": 64,
+      "cacheHitCount": 64,
+      "networkCount": 0,
+      "transferBytes": 0,
+      "resourceSample": [
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4.899999998509884
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 4.899999998509884
+        },
+        {
+          "transfer": 0,
+          "encoded": 524288,
+          "duration": 5
+        }
+      ]
+    },
+    "coldServerAssetRequests": 64,
+    "warmServerAssetRequests": 0,
+    "cacheDirExists": true,
+    "cacheFiles": [
+      {
+        "name": "0097485e386b3578_0",
+        "size": 524775
+      },
+      {
+        "name": "0108fce346b09869_0",
+        "size": 524775
+      },
+      {
+        "name": "038be86ae24659f4_0",
+        "size": 524775
+      },
+      {
+        "name": "0b5d05962ad99b6a_0",
+        "size": 524775
+      },
+      {
+        "name": "0e079b88fe5cad2c_0",
+        "size": 524775
+      },
+      {
+        "name": "136e9c6ce316d10b_0",
+        "size": 524775
+      },
+      {
+        "name": "18618409778c8ca2_0",
+        "size": 524775
+      },
+      {
+        "name": "21b3df488098d3f5_0",
+        "size": 524775
+      },
+      {
+        "name": "23ec81301553b81c_0",
+        "size": 524774
+      },
+      {
+        "name": "2c674feb255649c6_0",
+        "size": 524775
+      },
+      {
+        "name": "2ca23e537b6e1f6e_0",
+        "size": 524775
+      },
+      {
+        "name": "2d287656d41e979b_0",
+        "size": 524775
+      },
+      {
+        "name": "2d8c991537c745f9_0",
+        "size": 524775
+      },
+      {
+        "name": "2fed7e806266b4dd_0",
+        "size": 524775
+      },
+      {
+        "name": "36a01417c37a9866_0",
+        "size": 524775
+      },
+      {
+        "name": "3f3579aa20a0cee5_0",
+        "size": 524775
+      },
+      {
+        "name": "4117623ffeeb032c_0",
+        "size": 524775
+      },
+      {
+        "name": "4ae101ee8826bc4b_0",
+        "size": 524775
+      },
+      {
+        "name": "52c6e8bd0bebc337_0",
+        "size": 524774
+      },
+      {
+        "name": "550e401a3a7a5a0f_0",
+        "size": 524775
+      },
+      {
+        "name": "57ef73864d2e9105_0",
+        "size": 524775
+      },
+      {
+        "name": "583e526a52589426_0",
+        "size": 524775
+      },
+      {
+        "name": "59b40eaef79680e8_0",
+        "size": 524775
+      },
+      {
+        "name": "5e4b37413d0ebf8d_0",
+        "size": 524775
+      },
+      {
+        "name": "5eda0d722c642b22_0",
+        "size": 524774
+      },
+      {
+        "name": "5f7498488b7c5551_0",
+        "size": 524775
+      },
+      {
+        "name": "69868b33704078a6_0",
+        "size": 524775
+      },
+      {
+        "name": "6a873ee78bb447f5_0",
+        "size": 524774
+      },
+      {
+        "name": "7218bb53f1d9ed8f_0",
+        "size": 524774
+      },
+      {
+        "name": "72fdb5104553338a_0",
+        "size": 524775
+      }
+    ],
+    "timestamp": "2026-12-22T01:43:19.596Z"
+  }
+]
