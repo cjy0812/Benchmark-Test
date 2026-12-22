@@ -149,4 +149,4 @@ Zero-copy 和 Vulkan 每组只有 2 次，样本不足；分数差异处于页�
 - [x] 报告明确区分功能探测、性能结果和未完成实验。
 - [x] 主 Chrome Profile / Local State 未修改。
 - [x] Git diff --check 通过。
-- [ ] Git commit、push 和远程同步确认。
+- [x] 已提交并 push；本地 main 与 origin/main 同步（提交 93e7e98）。
